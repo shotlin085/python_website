@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlgoVision | Premium Algorithm Visualizer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">Algo<span>Vision</span></div>
+        <div class="nav-links">
+            <a href="#" class="active">Home</a>
+            <a href="#visualizer">Visualizer</a>
+            <button id="showModalBtn" class="btn-primary btn-small">Learn More</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Experience Algorithms <br><span class="gradient-text">Like Never Before</span></h1>
+            <p>A mesmerizing visual journey through the world of computer science algorithms. Watch data sort itself in real-time with beautiful fluid animations.</p>
+            <a href="#visualizer" class="btn-primary">Start Visualizing</a>
+        </div>
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+    </header>
+
+    <!-- Visualizer Section -->
+    <section id="visualizer" class="visualizer-section">
+        <div class="container">
+            <h2>Sorting <span class="gradient-text">Visualizer</span></h2>
+            
+            <div class="controls">
+                <button id="generateArray" class="btn-secondary">Generate New Array</button>
+                <div class="slider-container">
+                    <label for="arraySize">Size & Speed:</label>
+                    <input type="range" id="arraySize" min="10" max="100" value="50">
+                </div>
+                <button id="bubbleSort" class="btn-primary">Bubble Sort</button>
+                <button id="insertionSort" class="btn-primary">Insertion Sort</button>
+                <button id="selectionSort" class="btn-primary">Selection Sort</button>
+            </div>
+
+            <div class="visualization-container">
+                <div id="array-container" class="array-container"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal / Popup -->
+    <div id="infoModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-header">
+                <h3>Welcome to <span class="gradient-text">AlgoVision</span></h3>
+            </div>
+            <div class="modal-body">
+                <p>This is a premium Python Flask application demonstrating algorithm visualization.</p>
+                <ul class="features-list">
+                    <li>✨ Built with Flask Backend</li>
+                    <li>🎨 Premium Dark UI Design</li>
+                    <li>⚡ Real-time Animations</li>
+                    <li>📱 Fully Responsive</li>
+                </ul>
+                <p>Click outside or press the close button to dismiss this popup.</p>
+            </div>
+            <div class="modal-footer">
+                <button id="closeModalBtn" class="btn-primary">Awesome, let's go!</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 AlgoVision Project. Built with Python & Flask.</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
